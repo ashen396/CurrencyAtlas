@@ -102,3 +102,9 @@ This compiles the code into optimized, static assets inside the `/dist` director
 
 ## 📝 License
 This project is open-source and available under the [MIT License](LICENSE).
+
+## Screenshots
+<img width="1920" height="918" alt="image" src="https://github.com/user-attachments/assets/76b93c12-d446-4b68-9710-cab362936342" />
+<img width="1920" height="918" alt="image" src="https://github.com/user-attachments/assets/8626fe56-2447-41e1-bcdf-8a5be3b3743d" />
+<img width="1920" height="921" alt="image" src="https://github.com/user-attachments/assets/698da9d8-e95c-4840-8b32-e244e25e3a8b" />
+
